@@ -1,0 +1,94 @@
+[
+	{
+		"name": "CORE",
+		"dtbo_name": "",	
+		"motherboard_support": "",
+		"mutual_exclusion": "IO LORA 4G",
+		"status": "enable"
+	},	
+	{
+		"name": "IO",
+		"dtbo_name": "",	
+		"motherboard_support": "",
+		"mutual_exclusion": "CORE LORA 4G",
+		"status": "disabled"
+	},
+	{
+		"name": "LORA",
+		"dtbo_name": "imx8mp-debix-lora-board.dtbo",	
+		"motherboard_support": "",
+		"mutual_exclusion": "CORE IO 4G",
+		"status": "disabled"
+	},
+	{
+		"name": "4G",
+		"dtbo_name": "imx8mp-debix-4g-board.dtbo",	
+		"motherboard_support": "",
+		"mutual_exclusion": "CORE IO LORA",
+		"status": "disabled"
+	},
+	{
+		"name": "TD050A",
+		"dtbo_name": "imx8mp-debix-core-TD050A.dtbo",	
+		"motherboard_support": "CORE IO LORA",
+		"mutual_exclusion": "TD070A TD080A TD101A 4G",
+		"description": "Debix TD050A panel",
+		"status": "disabled"
+	},
+	{
+		"name": "TD070A",
+		"dtbo_name": "imx8mp-debix-core-TD070A.dtbo",	
+		"motherboard_support": "CORE IO LORA",
+		"mutual_exclusion": "TD050A TD080A TD101A 4G",
+		"description": "Debix TD070A panel",
+		"status": "disabled"
+	},
+	{
+		"name": "TD101A",
+		"dtbo_name": "imx8mp-debix-core-TD101A.dtbo",	
+		"motherboard_support": "CORE IO LORA",
+		"mutual_exclusion": "TD050A TD080A TD070A 4G",
+		"description": "Debix TD181A panel",
+		"status": "disabled"
+	},
+	{
+		"name": "TD080A",
+		"dtbo_name": "imx8mp-debix-core-TD080A.dtbo",	
+		"motherboard_support": "CORE IO LORA",
+		"mutual_exclusion": "TD050A TD070A TD101A 4G",
+		"description": "Debix TD080A panel",
+		"status": "disabled"
+	},
+	{
+		"name": "TD080B",
+		"dtbo_name": "imx8mp-debix-core-TD080B.dtbo",	
+		"motherboard_support": "CORE LORA",
+		"mutual_exclusion": "IO",
+		"description": "Debix TD080B panel",
+		"status": "disabled"
+	},
+	{
+		"name": "200A",
+		"dtbo_name": "imx8mp-debix-core-gc2145.dtbo",	
+		"motherboard_support": "CORE LORA",
+		"mutual_exclusion": "IO 500A 1300A",
+		"description": "Debix 200A Camera",
+		"status": "disabled"
+	},
+	{
+		"name": "500A",
+		"dtbo_name": "imx8mp-debix-core-ov5640.dtbo",	
+		"motherboard_support": "CORE LORA",
+		"mutual_exclusion": "IO 200A 1300A",
+		"description": "Debix 500A Camera",
+		"status": "disabled"
+	},
+	{
+		"name": "1300A",
+		"dtbo_name": "imx8mp-debix-core-ar1335.dtbo",	
+		"motherboard_support": "CORE LORA",
+		"mutual_exclusion": "IO 500A 200A",
+		"description": "Debix 1300A Camera",
+		"status": "disabled"
+	}
+]

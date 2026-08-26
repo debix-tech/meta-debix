@@ -1,0 +1,56 @@
+Upstream-Status: Inappropriate [Path By Debix John_gao]
+diff -urN v4l2-original/sensor/ar1335/ar1335_mipi_v3.c v4l2/sensor/ar1335/ar1335_mipi_v3.c
+--- v4l2-original/sensor/ar1335/ar1335_mipi_v3.c	2026-08-06 10:22:57.233609451 +0000
++++ v4l2/sensor/ar1335/ar1335_mipi_v3.c	2026-08-06 10:23:17.538031441 +0000
+@@ -241,7 +241,7 @@
+ 	pr_debug("enter %s\n", __func__);
+ 
+ 	if (gpio_is_valid(sensor->pwn_gpio))
+-		gpio_set_value_cansleep(sensor->pwn_gpio, 1);
++		gpio_direction_output(sensor->pwn_gpio, 1);
+ 
+ 	ret = clk_prepare_enable(sensor->sensor_clk);
+ 	if (ret < 0)
+@@ -254,7 +254,7 @@
+ {
+ 	pr_debug("enter %s\n", __func__);
+ 	if (gpio_is_valid(sensor->pwn_gpio))
+-		gpio_set_value_cansleep(sensor->pwn_gpio, 0);
++		gpio_direction_output(sensor->pwn_gpio, 0);
+ 	clk_disable_unprepare(sensor->sensor_clk);
+ 
+ 	return 0;
+@@ -935,10 +935,10 @@
+ 	if (!gpio_is_valid(sensor->rst_gpio))
+ 		return;
+ 
+-	gpio_set_value_cansleep(sensor->rst_gpio, 0);
++	gpio_direction_output(sensor->rst_gpio, 0);
+ 	msleep(20);
+ 
+-	gpio_set_value_cansleep(sensor->rst_gpio, 1);
++	gpio_direction_output(sensor->rst_gpio, 1);
+ 	msleep(20);
+ 
+ 	return;
+@@ -1012,9 +1012,9 @@
+ 
+ 	sensor->i2c_client = client;
+ 
+-	sensor->pwn_gpio = of_get_named_gpio(dev->of_node, "pwn-gpios", 0);
++	sensor->pwn_gpio = of_get_named_gpio(dev->of_node, "powerdown-gpios", 0);
+ 	if (!gpio_is_valid(sensor->pwn_gpio))
+-		dev_warn(dev, "No sensor pwdn pin available");
++		dev_warn(dev, "No sensor powerdown pin available");
+ 	else {
+ 		retval = devm_gpio_request_one(dev, sensor->pwn_gpio,
+ 						GPIOF_OUT_INIT_HIGH,
+@@ -1026,7 +1026,7 @@
+ 		}
+ 	}
+ 
+-	sensor->rst_gpio = of_get_named_gpio(dev->of_node, "rst-gpios", 0);
++	sensor->rst_gpio = of_get_named_gpio(dev->of_node, "reset-gpios", 0);
+ 	if (!gpio_is_valid(sensor->rst_gpio))
+ 		dev_warn(dev, "No sensor reset pin available");
+ 	else {

@@ -1,0 +1,17 @@
+diff -urN wpa_supplicant-2.11-aaa7ec2f-original/wpa_supplicant/defconfig wpa_supplicant-2.11-aaa7ec2f/wpa_supplicant/defconfig
+Upstream-Status: Inappropriate [Path By Debix John_gao]
+--- wpa_supplicant-2.11-aaa7ec2f-original/wpa_supplicant/defconfig	2023-12-29 09:12:59.000000000 +0000
++++ wpa_supplicant-2.11-aaa7ec2f/wpa_supplicant/defconfig	2026-08-11 09:40:27.280605471 +0000
+@@ -379,10 +379,10 @@
+ 
+ # Add support for new DBus control interface
+ # (fi.w1.wpa_supplicant1)
+-#CONFIG_CTRL_IFACE_DBUS_NEW=y
++CONFIG_CTRL_IFACE_DBUS_NEW=y
+ 
+ # Add introspection support for new DBus control interface
+-#CONFIG_CTRL_IFACE_DBUS_INTRO=y
++CONFIG_CTRL_IFACE_DBUS_INTRO=y
+ 
+ # Add support for loading EAP methods dynamically as shared libraries.
+ # When this option is enabled, each EAP method can be either included
