@@ -33,7 +33,7 @@ Follow the instructions here: https://docs.yoctoproject.org/5.2.2/singleindex.ht
 
 Use the i.MX Linux BSP manifest repository to create the Yocto Project layers.
 ```
-$: repo init -u https://github.com/debix-tech/imx-manifest.git -b imx-linux-walnascar -m imx-6.12.49-2.2.0-debix.xml
+$: repo init -u https://github.com/debix-tech/imx-manifest.git -b imx-linux-walnascar -m imx-6.12.49-2.2.0_debix.xml
 $: repo sync
 ```
 
