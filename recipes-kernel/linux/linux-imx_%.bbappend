@@ -10,7 +10,7 @@ LINUX_IMX_SRC = "git://github.com/debix-tech/linux-nxp-debix.git;protocol=https;
 SRCBRANCH = "lf-6.12.49-2.2.0"
 KBRANCH = "${SRCBRANCH}"
 LOCALVERSION = ""
-SRCREV = "5c15afeb2e05f5696f79155795ba3ca639b7a5b3"
+SRCREV = "118f031e1aea524fb17676a3676aafefa84c24d6"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 

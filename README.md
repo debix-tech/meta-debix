@@ -9,10 +9,10 @@ The following development boards were tested in this release.
 |-----------------|--------------|----------------------------------|
 | i.MX 8M Plus    | Model A&B&Infinity    | imx8mp-debix-model-a    |
 | i.MX 8ULP       | Under Construction    | Under Construction      |
-| i.MX 91         | Under Construction    | Under Construction      |
-|                 | Under Construction    | Under Construction      |
-| i.MX 93         | Under Construction    | Under Construction      |
-|                 | Under Construction    | Under Construction      |
+| i.MX 91         | BMB 13 A1             | imx91-debix-bmb-13-a1   |
+|                 | BMB 13 A2             | imx91-debix-bmb-13-a2   |
+| i.MX 93         | BMB 13 A1             | imx93-debix-bmb-13-a1   |
+|                 | BMB 13 A2             | imx93-debix-bmb-13-a2   |
 | i.MX 95         | Under Construction    | Under Construction      |
 |                 | Under Construction    | Under Construction      |
 |                 | Under Construction    | Under Construction      |
@@ -50,7 +50,10 @@ eg. setup imx8mp-debix-model-a
 ```
 EULA=1 DISTRO=debix-xwayland MACHINE=imx8mp-debix-model-a source imx-setup-release.sh -b build-debix
 ```
-
+eg. setup imx93-debix-bmb-13-a2
+```
+EULA=1 DISTRO=debix-xwayland MACHINE=imx93-debix-bmb-13-a2 source imx-setup-release.sh -b build-debix
+```
 #### End User License Agreement
 
 The NXP i.MX End User License Agreement (EULA) is displayed during the setup process.
