@@ -6,6 +6,6 @@
 UBOOT_SRC = "git://github.com/debix-tech/uboot-nxp-debix.git;protocol=https"
 SRCBRANCH = "lf_v2025.04-yocto-6.12.49-2.2.0"
 LOCALVERSION = "-${SRCBRANCH}"
-SRCREV = "25ee6b1c4cdc9d0176c2214ae5cde41896b80956"
+SRCREV = "7f153439ef1203ac78ec863397b59c72f76cf78e"
 
 #UBOOT_MACHINE:append = " imx8mp_debix_model_a_defconfig"
