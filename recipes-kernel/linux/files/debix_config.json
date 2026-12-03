@@ -90,5 +90,13 @@
 		"mutual_exclusion": "IO 500A 200A",
 		"description": "Debix 1300A Camera",
 		"status": "disabled"
+	},
+	{
+		"name": "M7 rpmsg",
+		"dtbo_name": "imx8mp-debix-rpmsg.dtbo",	
+		"motherboard_support": "CORE",
+		"mutual_exclusion": "IO LORA 4G",
+		"description": "Debix M7 RPMSG",
+		"status": "disabled"
 	}
 ]

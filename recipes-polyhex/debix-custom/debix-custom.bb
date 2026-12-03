@@ -13,6 +13,7 @@ RDEPENDS:${PN} += " bash python3-core "
 EXTRA_OEMAKE = " SBINDIR='${sbindir}' "
 INSANE_SKIP:${PN} += "file-rdeps"
 INSANE_SKIP:${PN} += "arch"
+INSANE_SKIP:${PN} += "already-stripped"
 
 S = "${WORKDIR}/git"
 
